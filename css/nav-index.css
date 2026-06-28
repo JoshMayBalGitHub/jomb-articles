@@ -1,0 +1,9 @@
+#nav-body {
+    background-color: #771d1d;
+    color: white;
+    text-align: center;
+    list-style-position: inside;
+}
+a {
+    color: #dcff42
+}

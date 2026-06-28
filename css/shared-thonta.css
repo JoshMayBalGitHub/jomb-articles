@@ -1,0 +1,41 @@
+/*Global CSS*/
+html {
+    scroll-behavior: smooth;
+}
+a {
+    text-decoration: none;
+}
+#big-title {
+    font-size: 60px;
+}
+
+/*The Hontora Times (Reused) V2*/
+
+/*TODO: Change the repeating IDs in the thta pages to classes¸ and fully customize to fit thta, rather than reusing tht-old — jmb~*/
+
+.normal-THT {  /*40px text, also non-floating time*/
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif, 'Liberation Serif';
+}
+
+.fl-time { /*used for floating time*/
+    color:black;
+    font-size: 25px;
+    font-family: 'Times New Roman', Times, serif, 'Liberation Serif';
+}
+.thtext {
+    color:black;
+    display: none;
+}
+.Title-THT {
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif, 'Liberation Serif';
+}
+.Title-THT2 {
+    font-size: 35px;
+    font-family: 'Times New Roman', Times, serif, 'Liberation Serif';
+}
+.Title-THT3 {
+    font-size: 30px;
+    font-family: 'Times New Roman', Times, serif, 'Liberation Serif';
+}
