@@ -4,7 +4,18 @@
 
 Oooh the Halloween update 👻🎃🍬 (1.1)
 
-### 1.1 October 31, 2026 - ???
+### 1.2 November 25, 2026 - ???
+
+- added the complete draft of session 4 out of 9 in in defense of DiaMat
+    - hopefully I'll have time to complete this series of rethreading of philosophical debates - caj~
+
+- added the pax silica notes from november 16 to 19
+    - a bit ranty, unprofressional, but more personal diary notes of caj
+
+- added a webpage on quotations that caj has collected
+    - incomplete, but some of it is from the RCI and some from Trotsky himself
+
+### 1.1 October 31, 2026 - 24 November 2026
 
 - added an article on 'current events'
     - it is 'Socialism in the Philippines: A Trotskyist's Reflection' and is in a page dedicated to current events stuff
