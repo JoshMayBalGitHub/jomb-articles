@@ -6,6 +6,9 @@ Oooh the Halloween update 👻🎃🍬 (1.1)
 
 ### 1.2 November 25, 2026 - ???
 
+- added a new quotation collection of caj of the perspectives of the filipino revolution
+    - the PPHR is by some filipino Trotskyist during April 1987 that is republished [here](https://marxist.com/perspectives-for-the-philippine-revolution) by the RCI.
+
 - added the complete draft of session 4 out of 9 in in defense of DiaMat
     - hopefully I'll have time to complete this series of rethreading of philosophical debates - caj~
 
